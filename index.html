@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PiggyVest - Save and Invest</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="clone.css">
+</head>
+
+<body>
+
+  <!-- SEPARATE NAVIGATION BAR -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#" class="brand">
+        <span><img src="img/logo (2).svg" alt="PiggyVest"></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="nav-content" id="navContent">
+        <ul class="nav-links">
+          <li class="nav-dropdown">
+            <a href="#savings">Save <i class="bi bi-chevron-down"></i></a>
+            <div class="dropdown-panel">
+              <a href="#savings">Piggybank</a>
+              <a href="#savings">Safelock</a>
+              <a href="#savings">Target Savings</a>
+              <a href="#savings">Flex Naira</a>
+              <a href="#savings">Flex Dollar</a>
+              <a href="#savings">HouseMoney</a>
+            </div>
+          </li>
+          <li><a href="#investment">Invest</a></li>
+          <li><a href="#stories">Stories</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li class="nav-dropdown">
+            <a href="#footer">Resources <i class="bi bi-chevron-down"></i></a>
+            <div class="dropdown-panel">
+              <a href="#footer">Blog</a>
+              <a href="#footer">Growmups</a>
+              <a href="#footer">Newsletter</a>
+              <a href="#footer">Savings Report</a>
+              <a href="#footer">Press</a>
+            </div>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#" class="btn btn-dark">Create free account</a>
+          <a href="#" class="btn btn-outline">Sign in</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-heading">
+          <!-- <h1>The better way <span>✿</span> to save<br>and invest.</h1> -->
+          <h1>The better way <span class="rotating-icon"><img src="img/download (7).svg" alt=""></span> to save<br>and invest.</h1>
+
+
+          <div class="hero-description">
+            <p>Piggyvest helps over 6 million customers achieve their financial goals by helping them save and invest with ease.</p>
+            <div class="store-buttons">
+              <a href="#" class="store-button"><i class="bi bi-apple"></i> Get on iPhone</a>
+              <a href="#" class="store-button android"><img src="img/google-icon.svg" alt=""></i> Get on Android</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img src="img/headerBGhome-9c6bf21c25fa09992d4dffc8395557b0.avif" alt="Friends spending time together">
+
+          <div class="floating-notice notice-left">
+            <i class="bi bi-house-heart-fill"></i>
+            <span><b>My House Rent</b><small>₦800,000</small></span>
+          </div>
+
+          <div class="floating-notice notice-right">
+            <i class="bi bi-airplane-fill"></i>
+            <span><b>Interest for July</b><small>+₦105,000</small></span>
+          </div>
+
+          <div class="floating-notice notice-bottom">
+            <i class="bi bi-people-fill"></i>
+            <span><b>Group Trip Cape Verde</b><small>₦150,000</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECURITY -->
+    <section class="security-section">
+      <div class="security-inner">
+        <!-- <div ><i><img src="img/download (5).svg" alt=""> </i></div> -->
+        <div><i><img src="img/download (5).svg" alt="" class="rotating-icon"></i></div>
+
+        <div>
+          <h3>Your security is our priority</h3>
+          <p>Piggyvest uses the highest level of internet security and is secured by 256-bit SSL security encryption to ensure your information is completely protected.</p>
+        </div>
+        <a href="#" class="security-link">More on our security measures <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </section>
+
+
+    <!-- SAVINGS -->
+    <section class="savings-section section-pad" id="savings">
+      <div class="section-container">
+        <div class="section-heading">
+          <span class="eyebrow">Why Piggyvest?</span>
+          <h2>Many ways to build your savings</h2>
+          <p>Earn 12%-20% interest per annum when you save with any of these Piggyvest plans.</p>
+        </div>
+
+        <!-- <div class="savings-grid">
+
+          <article class="saving-card card-blue">
+            <div class="saving-icon"><i class="bi bi-piggy-bank-fill"></i></div>
+            <h3>Automated Savings</h3>
+            <p>Build a dedicated savings habit with automatic daily, weekly or monthly savings.</p>
+            <a href="#">Learn more <i class="bi bi-arrow-up-right"></i></a>
+            <div class="phone-card">
+              <small>Piggybank · Total savings</small>
+              <strong>₦720,842.31</strong>
+              <span>My savings</span>
+            </div>
+          </article>
+
+          <article class="saving-card card-lightblue">
+            <div class="saving-icon"><i class="bi bi-lock-fill"></i></div>
+            <h3>Fixed Savings</h3>
+            <p>Lock money away for a fixed period of time and earn interest on your savings.</p>
+            <a href="#">Learn more <i class="bi bi-arrow-up-right"></i></a>
+            <div class="phone-card">
+              <small>Safelock · Locked savings</small>
+              <strong>₦1,000,000.00</strong>
+              <span>Maturity date</span>
+            </div>
+          </article>
+
+          <article class="saving-card card-green">
+            <div class="saving-icon"><i class="bi bi-bullseye"></i></div>
+            <h3>Goal-oriented Savings</h3>
+            <p>Save towards a specific goal with friends or alone, while earning interest.</p>
+            <a href="#">Learn more <i class="bi bi-arrow-up-right"></i></a>
+            <div class="phone-card">
+              <small>Target Savings · My target</small>
+              <strong>₦928,500.00</strong>
+              <span>My savings goal</span>
+            </div>
+          </article>
+
+          <article class="saving-card card-pink">
+            <div class="saving-icon"><i class="bi bi-stars"></i></div>
+            <h3>Emergency Savings</h3>
+            <p>Save for unexpected emergencies and build a financial safety net.</p>
+            <a href="#">Learn more <i class="bi bi-arrow-up-right"></i></a>
+            <div class="phone-card">
+              <small>Flex Naira · Available balance</small>
+              <strong>₦720,842.31</strong>
+              <span>Emergency funds</span>
+            </div>
+          </article>
+
+          <article class="saving-card card-dark">
+            <div class="saving-icon"><i class="bi bi-currency-dollar"></i></div>
+            <h3>Dollar Savings</h3>
+            <p>Save and grow your money in dollars while protecting its value.</p>
+            <a href="#">Learn more <i class="bi bi-arrow-up-right"></i></a>
+            <div class="phone-card">
+              <small>Flex Dollar · Available balance</small>
+              <strong>$4,291.42</strong>
+              <span>Dollar wallet</span>
+            </div>
+          </article>
+
+          <article class="saving-card card-orange">
+            <div class="saving-icon"><i class="bi bi-house-heart-fill"></i></div>
+            <h3>Rent Savings</h3>
+            <p>Plan ahead and save gradually towards your next rent payment.</p>
+            <a href="#">Learn more <i class="bi bi-arrow-up-right"></i></a>
+            <div class="phone-card">
+              <small>HouseMoney · My rent savings</small>
+              <strong>₦650,000.00</strong>
+              <span>Rent goal</span>
+            </div>
+          </article>
+
+        </div> -->
+
+
+      <!-- <div class="savings-grid">
+
+          <div class="saving-card automated">
+              <div class="icon">♟</div>
+              <h3>Automated Savings</h3>
+              <p>Build a dedicated savings faster on your terms, automatically or manually.</p>
+              <a href="#">Learn more →</a>
+
+              <div class="illustration">
+                  <div class="cloud"></div>
+                  <div class="bank-card">
+                      <div class="card-top">
+                          <span>● PiggyBank</span>
+                          <span>◉</span>
+                      </div>
+                      <small>16% per annum</small>
+                      <h2>₦720,842.31</h2>
+                      <small>PocketApp: 7323951817</small>
+                  </div>
+              </div>
+          </div>
+
+          <div class="saving-card fixed">
+              <div class="icon">♙</div>
+              <h3>Fixed Savings</h3>
+              <p>Lock money away for a fixed duration without having access to it until maturity.</p>
+              <a href="#">Learn more →</a>
+
+              <div class="illustration">
+                  <div class="cloud"></div>
+                  <div class="bank-card">
+                      <div class="card-top">
+                          <span>● Safelock</span>
+                          <span>◉</span>
+                      </div>
+                      <small>15% per annum</small>
+                      <h2>₦1,502,200.58</h2>
+                      <small>PocketApp: 7323951817</small>
+                  </div>
+              </div>
+          </div>
+
+          <div class="saving-card goal">
+              <div class="icon">♧</div>
+              <h3>Goal-oriented Savings</h3>
+              <p>Save towards multiple goals on your own or with a group.</p>
+              <a href="#">Learn more →</a>
+
+              <div class="illustration">
+                  <div class="cloud"></div>
+                  <div class="bank-card">
+                      <div class="card-top">
+                          <span>● Target Savings</span>
+                          <span>◉</span>
+                      </div>
+                      <small>15% per annum</small>
+                      <h2>₦928,500.00</h2>
+                      <small>PocketApp: 7323951817</small>
+                  </div>
+              </div>
+          </div>
+
+          <div class="saving-card emergency">
+              <div class="icon">✥</div>
+              <h3>Emergency Savings</h3>
+              <p>Save, transfer, manage, organise, and withdraw your money at any time.</p>
+              <a href="#">Learn more →</a>
+
+              <div class="illustration">
+                  <div class="cloud"></div>
+                  <div class="bank-card">
+                      <div class="card-top">
+                          <span>● Flex Naira</span>
+                          <span>◉</span>
+                      </div>
+                      <small>12% per annum</small>
+                      <h2>₦720,842.31</h2>
+                      <small>PocketApp: 7323951817</small>
+                  </div>
+              </div>
+          </div>
+
+          <div class="saving-card dollar">
+              <div class="icon">✣</div>
+              <h3>Dollar Savings</h3>
+              <p>Save and grow your money in Dollars.</p>
+              <a href="#">Learn more →</a>
+
+              <div class="illustration">
+                  <div class="cloud"></div>
+                  <div class="bank-card">
+                      <div class="card-top">
+                          <span>● Flex Dollar</span>
+                          <span>◉</span>
+                      </div>
+                      <small>6% per annum</small>
+                      <h2>$4,291.42</h2>
+                      <small>PocketApp: 7323951817</small>
+                  </div>
+              </div>
+          </div>
+
+          <div class="saving-card rent">
+              <div class="icon">⌂</div>
+              <h3>Rent Savings</h3>
+              <p>Prepare ahead for your rent and household expenses.</p>
+              <a href="#">Learn more →</a>
+
+              <div class="illustration">
+                  <div class="cloud"></div>
+                  <div class="bank-card">
+                      <div class="card-top">
+                          <span>● HouseMoney</span>
+                          <span>◉</span>
+                      </div>
+                      <small>15% per annum</small>
+                      <h2>₦650,000.00</h2>
+                      <small>PocketApp: 7323951817</small>
+                  </div>
+              </div>
+          </div>
+
+      </div> -->
+      <div class="savings-grid">
+
+        <!-- BOX 1: AUTOMATED SAVINGS -->
+        <div class="saving-box automated">
+
+          <div class="card-front">
+                <div class="icon"><img src="img/download (8).svg" alt=""></div>
+                <h3>Automated Savings</h3>
+                <p>Build a dedicated savings faster on your terms, automatically or manually.</p>
+                <a href="#">Learn more →</a>
+
+                <div class="illustration">
+                    <div class="account-card">
+                        <span>PiggyBank</span>
+                        <small>16% per annum</small>
+                        <h2>₦720,842.31</h2>
+                        <small>PiggyBank Balance</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-back">
+                <div class="icon"><img src="img/download (8).svg" alt=""></div>
+                <h3>Automated Savings</h3>
+                <p>Make saving effortless. Set your savings target and let your money grow automatically.</p>
+                <a href="#">Start saving →</a>
+
+                <div class="illustration">
+                  <div><img src="img/offeringAlt1-475513e19bbaf9e4eddf1fbc56b8cf7f.png" alt="" width="350px" height="150vh"></div>
+                  
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BOX 2: FIXED SAVINGS -->
+        <div class="saving-box fixed">
+
+            <div class="card-front">
+                <div class="icon"><img src="img/download (9).svg" alt=""></div>
+                <h3>Fixed Savings</h3>
+                <p>Lock money away for a fixed duration without having access to it until maturity.</p>
+                <a href="#">Learn more →</a>
+
+                <div class="illustration">
+                  <div><img src="img/offeringAlt2-e75e2e6223532151ecdc56a3a832e8d7.png" alt="" width="350px" height="150vh"></div>
+                   
+                </div>
+            </div>
+
+            <div class="card-back">
+                <div class="icon"><img src="img/download (9).svg" alt=""></div>
+                <h3>Fixed Savings</h3>
+                <p>Put your money away and earn interest while you wait for your savings to mature.</p>
+                <a href="#">Lock your money →</a>
+
+                <div class="illustration">
+                    <div class="decor-circle"></div>
+                    <div class="account-card">
+                        <span>Fixed Deposit</span>
+                        <small>Investment amount</small>
+                        <h2>₦2,000,000</h2>
+                        <small>Growing your money</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BOX 3: GOAL-ORIENTED SAVINGS -->
+        <div class="saving-box goal">
+
+            <div class="card-front">
+                <div class="icon"><img src="img/download (10).svg" alt=""></div>
+                <h3>Goal-oriented Savings</h3>
+                <p>Save towards multiple goals on your own or with a group.</p>
+                <a href="#">Learn more →</a>
+
+                <div class="illustration">
+                    <div class="account-card">
+                        <span>Target Savings</span>
+                        <small>15% per annum</small>
+                        <h2>₦928,500.00</h2>
+                        <small>Target Balance</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-back">
+                <div class="icon"><img src="img/download (10).svg" alt=""></div>
+                <h3>Goal-oriented Savings</h3>
+                <p>Give your dreams a deadline. Create goals and save towards achieving them.</p>
+                <a href="#">Create a goal →</a>
+
+                <div class="illustration">
+                    <div><img src="img/offeringAlt3-56d2f150cf822112077ebd233b2ee16f.png" alt="" width="350px" height="150vh"></div>
+             
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BOX 4: EMERGENCY SAVINGS -->
+        <div class="saving-box emergency">
+
+            <div class="card-front">
+                <div class="icon"><img src="img/download (11).svg" alt=""></div>
+                <h3>Emergency Savings</h3>
+                <p>Save, transfer, manage, organise, and withdraw your money at any time.</p>
+                <a href="#">Learn more →</a>
+
+                <div class="illustration">
+                    <div class="account-card">
+                        <span>Flex Naira</span>
+                        <small>12% per annum</small>
+                        <h2>₦720,842.31</h2>
+                        <small>Flex Naira Balance</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-back">
+                <div class="icon"><img src="img/download (11).svg" alt=""></div>
+                <h3>Emergency Savings</h3>
+                <p>Be prepared for unexpected expenses. Keep your emergency funds within reach.</p>
+                <a href="#">Save for emergencies →</a>
+
+                <div class="illustration">
+                  <div><img src="img/cardBox5-0ddf3128a1a8b1641922c4197f7fa23a.png" alt="" width="350px" height="150vh"></div>
+                  
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BOX 5: DOLLAR SAVINGS -->
+        <div class="saving-box dollar">
+
+            <div class="card-front">
+                <div class="icon"><img src="img/download (12).svg" alt=""></div>
+                <h3>Dollar Savings</h3>
+                <p>Save and grow your money in Dollars.</p>
+                <a href="#">Learn more →</a>
+
+                <div class="illustration">
+                    <div class="account-card">
+                        <span>Flex Dollar</span>
+                        <small>6% per annum</small>
+                        <h2>$4,291.42</h2>
+                        <small>Dollar Balance</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-back">
+                <div class="icon"><img src="img/download (12).svg" alt=""></div>
+                <h3>Dollar Savings</h3>
+                <p>Protect your savings and grow your money in dollars while earning interest.</p>
+                <a href="#">Save in dollars →</a>
+
+                <div class="illustration">
+                    <div><img src="img/cardBox6-f09c576f1f2cac090f982e0fd26c852f.png" alt="" width="350px" height="150vh"></div>
+                  
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BOX 6: RENT SAVINGS -->
+        <div class="saving-box rent">
+
+            <div class="card-front">
+                <div class="icon"><img src="img/download (13).svg" alt=""></div>
+                <h3>Rent Savings</h3>
+                <p>Plan ahead and save towards your rent and household expenses.</p>
+                <a href="#">Learn more →</a>
+
+                <div class="illustration">
+                    <div class="account-card">
+                        <span>HouseMoney</span>
+                        <small>15% per annum</small>
+                        <h2>₦650,000.00</h2>
+                        <small>HouseMoney Balance</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-back">
+                <div class="icon"><img src="img/download (13).svg" alt=""></div>
+                <h3>Rent Savings</h3>
+                <p>Say goodbye to last-minute rent worries. Plan, save and pay your rent with ease.</p>
+                <a href="#">Start rent savings →</a>
+
+                <div class="illustration">
+                    <div><img src="img/cardBox7-cc7dab62a46a9cc8d62fba5352f0cfc8.png" alt="" width="350px" height="150vh"></div>
+                  
+                </div>
+            </div>
+
+        </div>
+
+      </div>
+
+
+
+
+        
+      <div class="center-button">
+          <a href="#" class="btn btn-blue">View interest rates <img src="img/download (4).svg" alt=""></i></a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- INVESTMENT -->
+    <section class="investment-section" id="investment">
+      <div class="section-container">
+        <div class="investment-heading">
+          <span class="investment-label">Investify</span>
+          <h2>Start investing with as<br>little as ₦5,000</h2>
+          <p>Build your wealth with carefully selected investment opportunities.</p>
+        </div>
+
+        <div class="investment-grid">
+          <article class="investment-card">
+            <div class="investment-art art-purple">
+              <!-- <div class="paper paper-one"> -->
+                <img src="img/investCard1-bbafcf1c3eefcc6f5ba06acea239e7cf.png" alt="" width="250px" height="100vh">
+                <img src="img/investCard2-9d6afdf3df90a9ac8825cc66edefb776.png" alt="" width="250px" height="100vh">
+                <img src="img/investCard3-d83405afb60d0b9df9b463527820db6d.png" alt="" width="250px" height="100vh">
+              <!-- </div> -->
+             
+            </div>
+            <h3>Earn returns on your investments</h3>
+            <p>Access curated investment opportunities and grow your money.</p>
+          </article>
+
+          <article class="investment-card">
+            <div class="investment-art art-mint">
+              <img src="img/investifyTwo-2c1b79b87509604a07e1badd51d09ea4.svg" alt="">
+              <div class="growth-box">
+                <span>Returns</span>
+                <strong>35.00%</strong>
+                <div>↗ ↗ ↗</div>
+              </div>
+            </div>
+            <h3>Competitive returns</h3>
+            <p>Benefit from investment opportunities designed to help you reach your financial goals.</p>
+          </article>
+
+          <article class="investment-card">
+            <div class="investment-art art-yellow">
+              <img src="img/investifyThree-985fe110cf5f7b501002842ea5c218e2.png" alt="" width="360px">
+              <div class="investment-phone">
+                <span>Investify</span>
+                <strong>₦50,000</strong>
+                <small>Portfolio value</small>
+                <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <h3>Expertly curated investments</h3>
+            <p>Invest in carefully selected opportunities managed by experts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SAVER OF THE MONTH VIDEO SECTION -->
+    <section class="saver-section" id="stories">
+
+      <div class="saver-top-band"></div>
+
+      <div class="saver-background">
+        <div class="saver-decoration saver-yellow"></div>
+        <div class="saver-decoration saver-pink"></div>
+
+        <div class="saver-video-frame">
+          <!-- Put the actual video file in this folder and name it saver-of-month.mp4 -->
+          <!-- <video controls playsinline preload="metadata" poster="saver-of-month-poster.jpg"> -->
+            <iframe width="1018" height="560" src="https://www.youtube.com/embed/5MJVj5h4uoU?si=HbsKUSEW6nPVXG5x" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <!-- Your browser does not support HTML video. -->
+          </video>
+        </div>
+
+        <div class="saver-title">
+          <span class="eyebrow">Real people. Real stories.</span>
+          <h2>Meet our <strong>Saver of the Month</strong></h2>
+          <p>Every saver has a story worth sharing.</p>
+        </div>
+      </div>
+
+    </section>
+
+
+    
+    <!-- OPENHOUSE -->
+    <section class="openhouse-section">
+      <div class="openhouse-outline">
+
+        <div class="openhouse-card">
+
+          <div class="openhouse-art">
+            <div class="openhouse-clouds"></div>
+
+            <div class="event-photo">
+              <img
+                src="img/cardBox1-63bf46c5c25194bf3fae4881ad465165.avif"
+                alt="Piggyvest community event"
+              >
+              <span class="openhouse-flower">✿</span>
+            </div>
+          </div>
+
+          <div class="openhouse-copy">
+            <h2>Piggyvest OpenHouse</h2>
+
+            <p>
+              Piggyvest OpenHouse is an annual community town-hall where we
+              connect with our users, share product updates, answer questions,
+              play games, and receive real-time feedback on our products.
+            </p>
+
+            <a href="#" class="btn btn-blue">
+              Learn More <i><img src="img/download (4).svg" alt=""></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+      <div class="testimonials-container">
+
+        <div class="section-heading">
+          <h2>
+            Join over 6 million people who<br>
+            save and invest with us
+          </h2>
+        </div>
+
+        <div class="testimonial-grid">
+
+          <article class="testimonial-card">
+            <img
+              class="customer-avatar"
+              src="https://i.pravatar.cc/100?img=47"
+              alt="Customer"
+            >
+
+            <p>
+              Hi lovelies, my name is Ezinne, I came to know about piggy vest
+              from a very close friend of mine, wh...
+            </p>
+
+            <div class="customer">
+              <b>— Ezinne B</b>
+            </div>
+          </article>
+
+
+          <article class="testimonial-card">
+            <img
+              class="customer-avatar"
+              src="https://i.pravatar.cc/100?img=44"
+              alt="Customer"
+            >
+
+            <p>
+              They help me to have extra savings apart from my bank account
+              and it's easy and trusted
+            </p>
+
+            <div class="customer">
+              <b>— Faousiyah A</b>
+            </div>
+          </article>
+
+
+          <article class="testimonial-card">
+            <img
+              class="customer-avatar"
+              src="https://i.pravatar.cc/100?img=49"
+              alt="Customer"
+            >
+
+            <p>
+              I saw the Piggyvest advertisement on BBNaija show 2022 and
+              checked the website. I was looking for so...
+            </p>
+
+            <div class="customer">
+              <b>— Christianah I</b>
+            </div>
+          </article>
+
+
+          <article class="testimonial-card">
+            <img
+              class="customer-avatar"
+              src="https://i.pravatar.cc/100?img=12"
+              alt="Customer"
+            >
+
+            <p>
+              Piggy vest has helped me learn how to save money and they
+              also give an interest per annum
+            </p>
+
+            <div class="customer">
+              <b>— Ogbonna M</b>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- FINAL DOWNLOAD AREA AND FOOTER -->
+    <footer class="final-section" id="footer">
+
+      <!-- FEATURED IN LOGO STRIP -->
+      <div class="featured-strip">
+        <span>As featured in</span>
+        <b class="techcabal">TC <small>techcabal</small></b>
+        <b class="cnbc">CNBC</b>
+        <b class="techcrunch">TC <small>TechCrunch</small></b>
+        <b class="pymnts">PYMNTS</b>
+        <b class="fastcompany">FASTCOMPANY</b>
+        <b class="cio">CIO</b>
+      </div>
+
+      <!-- DOWNLOAD APP AREA -->
+      <div class="download-area">
+
+        <div class="download-shape pink-shape">
+          <span></span>
+        </div>
+
+        <div class="download-shape green-shape">
+          <span></span><span></span><span></span>
+        </div>
+
+        <div class="download-center">
+          <div class="download-icon">
+            <i class="bi bi-lock-fill"></i>
+          </div>
+
+          <h2>Download<br>Piggyvest today.</h2>
+
+          <div class="download-buttons">
+            <a href="#" class="download-button">
+              <i class="bi bi-apple"></i> Get on iPhone
+            </a>
+            <a href="#" class="download-button">
+              <img src="img/google-icon.svg" alt=""></i> Get on Android
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- FOOTER COLUMNS -->
+      <div class="footer-main">
+
+        <div class="footer-column footer-brand-column">
+          <a href="#" class="footer-logo">
+            <i class="bi bi-lock-fill"></i> piggyvest
+          </a>
+
+          <p>The better way to<br>save and invest.</p>
+
+          <div class="qr-placeholder">
+            <!-- Replace this with the official PiggyVest QR image -->
+            <img src="img/NDPR-924e6ec526d93fbd8876c446ef856376.avif">
+          </div>
+        </div>
+
+
+        <div class="footer-column">
+          <h4>Products</h4>
+          <a href="#savings">Flex Naira</a>
+          <a href="#savings">Flex Dollar</a>
+          <a href="#savings">HouseMoney</a>
+          <a href="#investment">Investify</a>
+          <a href="#savings">PiggyBank</a>
+          <a href="#savings">SafeLock</a>
+          <a href="#savings">Target Savings</a>
+        </div>
+
+
+        <div class="footer-column">
+          <h4>Resources</h4>
+          <a href="#">Blog</a>
+          <a href="#">Growmups</a>
+          <a href="#">Newsletter</a>
+          <a href="#">Piggyvest Savings Report</a>
+          <a href="#">Press</a>
+        </div>
+
+
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">FAQs</a>
+          <a href="#">Blog</a>
+          <a href="#">Resources</a>
+        </div>
+
+
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <a href="#">IMS Policy</a>
+          <a href="#">Privacy</a>
+          <a href="#">Security</a>
+          <a href="#">Terms</a>
+          <a href="#">Report a Vulnerability</a>
+        </div>
+
+
+        <div class="footer-column footer-contact">
+          <div class="footer-socials">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-tiktok"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+
+          <p>Tesmot house, Abdulrahman<br>
+          Okene close, Victoria Island,<br>
+          Lagos, Nigeria.</p>
+
+          <a href="mailto:contact@piggyvest.com">contact@piggyvest.com</a>
+          <a href="tel:+2347009339339">+2347009339339</a>
+        </div>
+
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
